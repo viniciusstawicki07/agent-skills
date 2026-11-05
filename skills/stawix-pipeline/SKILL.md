@@ -1,6 +1,6 @@
 ---
 name: stawix-pipeline
-description: Fluxo de desenvolvimento do Vinicius para este projeto. Use ao iniciar ou terminar qualquer tarefa de código, corrigir bugs, atualizar CHANGELOG, fechar versão, sugerir tag semântica ou gerar comandos de commit e push. Atualiza o Skyle via MCP, segue SemVer, Keep a Changelog e as políticas de código do projeto, e nunca faz commit sozinho.
+description: Fluxo de desenvolvimento do responsável para este projeto. Use ao iniciar ou terminar qualquer tarefa de código, corrigir bugs, atualizar CHANGELOG, fechar versão, sugerir tag semântica ou gerar comandos de commit e push. Atualiza o Skyle via MCP, segue SemVer, Keep a Changelog e as políticas de código do projeto, e nunca faz commit sozinho.
 ---
 
 # Pipeline de desenvolvimento (Stawix)
@@ -9,7 +9,7 @@ Fluxo: **Skyle → código → CHANGELOG → versão semântica → comandos git
 
 ## Regras que nunca mudam
 
-1. **Nunca execute** `git commit`, `git push`, `git tag`, `git merge` nem abra PR. Gere os comandos e entregue ao Vinicius.
+1. **Nunca execute** `git commit`, `git push`, `git tag`, `git merge` nem abra PR. Gere os comandos e entregue ao responsável.
 2. **Sempre atualize o `CHANGELOG.md`** em toda mudança de código ou de comportamento (veja `references/changelog.md`).
 3. **Siga as políticas de código** em `references/politicas-codigo.md`.
 4. **Deploy é manual.** Não rode deploy, pipeline ou publicação.
@@ -46,7 +46,7 @@ Tipos de commit: `feat`, `fix`, `docs`, `refactor`, `test`, `chore`, `perf`. Mud
 
 **Tarefa que altera mais de um repositório** (por exemplo, backend e frontend em repositórios separados do mesmo projeto): atualize o `CHANGELOG.md` de cada repositório alterado, use no Skyle o componente de cada um e entregue os comandos de commit separados por repositório.
 
-## Ao fechar uma versão (só quando o Vinicius pedir)
+## Ao fechar uma versão (só quando o responsável pedir)
 
 1. Leia `[Unreleased]` e proponha o incremento pelas regras de `references/semver.md`, explicando em uma linha por quê.
 2. Descubra o formato da tag do projeto, nesta ordem:
@@ -69,7 +69,7 @@ git tag -a <tag> -m "<tag>"
 git push && git push origin <tag>
 ```
 
-5. Lembre que o deploy é o próximo passo, feito pelo Vinicius.
+5. Lembre que o deploy é o próximo passo, feito pelo responsável.
 
 ## Respostas
 

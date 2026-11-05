@@ -16,7 +16,7 @@ Formato `MAJOR.MINOR.PATCH` (ver https://semver.org/lang/pt-BR/). A tag segue o 
 
 ## Antes da 1.0.0
 
-Projetos em `0.y.z` ainda não têm API estável: mudança incompatível sobe o MINOR (0.4.0 → 0.5.0) e o resto sobe o PATCH. A `1.0.0` é decisão do Vinicius, quando o projeto entra em uso real.
+Projetos em `0.y.z` ainda não têm API estável: mudança incompatível sobe o MINOR (0.4.0 → 0.5.0) e o resto sobe o PATCH. A `1.0.0` é decisão do responsável, quando o projeto entra em uso real.
 
 ## Pré-lançamentos
 

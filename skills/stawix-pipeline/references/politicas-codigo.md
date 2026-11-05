@@ -1,6 +1,6 @@
 # Políticas de código
 
-> **Pendente:** este arquivo será preenchido com as políticas dos manuais do Vinicius. Até lá, siga apenas as regras abaixo e, em caso de dúvida de estilo, siga o padrão já usado no projeto.
+> **Pendente:** este arquivo será preenchido com as políticas dos manuais do responsável. Até lá, siga apenas as regras abaixo e, em caso de dúvida de estilo, siga o padrão já usado no projeto.
 
 ## Regras provisórias
 
