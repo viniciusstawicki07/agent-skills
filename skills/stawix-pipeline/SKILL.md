@@ -29,10 +29,11 @@ Fluxo: **Skyle → código → CHANGELOG → versão semântica → comandos git
 1. Rode os testes e o lint do que mudou.
 2. Adicione a entrada no `CHANGELOG.md`, em `[Unreleased]`, na categoria certa, com `(#<card>)` no fim.
 3. Se o card tiver checklist, marque cada etapa assim que ela for concluída com `skyle_passo(projeto, card, n)`. `n` começa em 1; marque somente trabalho já concluído, sem acumular todos os passos até o fim.
-4. Chame `skyle_done(projeto, card, resumo, proximo, changelog)`:
+4. Chame `skyle_done(projeto, card, resumo, proximo, changelog, testar)`:
    - `resumo`: uma frase com o que foi feito.
    - `proximo`: uma frase com o próximo passo.
    - `changelog`: a linha exata que você adicionou.
+   - `testar`: até 5 passos curtos para a pessoa conferir a entrega (o que abrir, o que fazer e o que deve acontecer). Omita só se a tarefa não tiver nada para testar.
    Se o MCP do Skyle não estiver disponível, siga sem ele e escreva o resumo e o próximo passo na resposta.
 5. Entregue os comandos de commit, sem executar:
 

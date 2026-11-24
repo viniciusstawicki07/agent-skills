@@ -8,6 +8,7 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e o 
 
 ### Changed
 
+- `stawix-pipeline`: `skyle_done` recebe `testar`, com até 5 passos para a pessoa conferir a entrega na tela Revisar do Skyle.
 - `stawix-pipeline`: texto neutro, sem nome pessoal ("o responsável" no lugar do nome), para uso em projetos open source.
 - `stawix-pipeline`: ao iniciar um card, ler o retorno do `skyle_start` e usar `skyle_card`/`skyle_anexo` quando a descrição vier cortada, houver anexos ou campos do bug; nunca abrir a interface do Skyle para ler um card.
 - `stawix-pipeline`: ao fechar uma versão, atualizar também o selo de versão do `README.md`, se existir.
