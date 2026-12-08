@@ -1,9 +1,9 @@
 # stawix-pipeline
 
-Skill para Claude Code e Codex que aplica o fluxo de desenvolvimento da Stawix Tech em um projeto: atualizar o [Skyle](#skyle) via MCP, manter o `CHANGELOG.md` no formato Keep a Changelog, versionar com SemVer e entregar os comandos de git prontos, **sem nunca fazer commit, push ou tag sozinho**.
+Skill para Claude Code e Codex que aplica o fluxo de desenvolvimento da Stawix Tech em um projeto: atualizar o [Skyle](#skyle) via MCP, manter o `CHANGELOG.md` no formato Keep a Changelog, versionar com SemVer e publicar o trabalho no git e no GitHub (commit, push, branch, issue e PR), **sempre em nome do responsável, sem citar agentes de IA**. Merge, tag e release só com pedido explícito.
 
 ```
-Skyle (MCP) → código → CHANGELOG.md → versão semântica → comandos git → deploy (manual)
+Skyle (MCP) → código → CHANGELOG.md → commit/PR → versão semântica → deploy (manual)
                       └──────── memória das sessões no ai-memory ────────┘
 ```
 
@@ -12,8 +12,8 @@ Skyle (MCP) → código → CHANGELOG.md → versão semântica → comandos git
 | Momento | O agente |
 | --- | --- |
 | Início da tarefa | Chama `skyle_start` no Skyle; em "corrija os bugs", chama `next_bug` e trabalha um por vez |
-| Fim da tarefa | Roda testes e lint, adiciona a linha em `[Unreleased]` com `(#card)`, chama `skyle_done` e entrega `git add` / `git commit` / `git push` para você executar |
-| Fechar versão (só quando pedido) | Propõe o incremento SemVer a partir do `[Unreleased]`, move a seção para `[X.Y.Z] - AAAA-MM-DD`, atualiza o manifesto e entrega os comandos de commit, `git tag` e push |
+| Fim da tarefa | Roda testes e lint, adiciona a linha em `[Unreleased]` com `(#card)`, chama `skyle_done` e faz o commit e o push (ou branch, PR e acompanhamento do CI, nos projetos com PRs) |
+| Fechar versão (só quando pedido) | Propõe o incremento SemVer a partir do `[Unreleased]`, move a seção para `[X.Y.Z] - AAAA-MM-DD`, atualiza o manifesto, faz o commit e cria a tag (nos projetos com PRs, abre o PR de release e cria a tag depois do merge) |
 | Deploy | Nunca. Fica com você |
 
 Sem o Skyle rodando, a skill pula as chamadas ao MCP e escreve o resumo e o próximo passo na resposta, então funciona desde já.
@@ -79,7 +79,7 @@ Exemplos de pedidos:
 ## Convenções
 
 - **Tags:** anotadas, no formato do projeto. O padrão é `vX.Y.Z` (ex.: `v1.5.0`). Para usar outro formato, declare no `AGENTS.md` do projeto, por exemplo `` Formato de tag: `X.Y.Z` (sem prefixo) ``. Sem declaração, a skill segue o padrão das tags que já existem no repositório.
-- **Projeto em vários repositórios:** quando uma tarefa altera mais de um (ex.: backend e frontend), cada repositório recebe sua entrada no CHANGELOG e seus próprios comandos de commit.
+- **Projeto em vários repositórios:** quando uma tarefa altera mais de um (ex.: backend e frontend), cada repositório recebe sua entrada no CHANGELOG e seu próprio commit.
 - **Commits:** Conventional Commits — `feat`, `fix`, `docs`, `refactor`, `test`, `chore`, `perf`; `!` para mudança incompatível; número do card no fim, `(#24)`.
 - **CHANGELOG:** uma linha por mudança, escrita para quem usa o software, sempre com `(#card)`.
 - **Projetos `0.y.z`:** mudança incompatível sobe o MINOR; a `1.0.0` é decisão manual.

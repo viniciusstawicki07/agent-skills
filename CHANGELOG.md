@@ -8,6 +8,8 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e o 
 
 ### Added
 
+- `stawix-pipeline`: o agente passa a executar o git e o GitHub (branch, add, commit, push, issues, labels e PRs, com acompanhamento do CI), adicionando os arquivos um a um e conferindo o diff. Merge, tag, release, apagar branch remoto e fechar issue ou PR de outra pessoa só com pedido explícito; force push, reescrita de histórico, push em branch protegido e `--no-verify` nunca.
+- `stawix-pipeline`: autoria só do responsável: nenhum `Co-Authored-By`, "Generated with", "Requested by", link de sessão ou nome de pessoa em commits, issues, PRs e comentários.
 - `stawix-pipeline`: fluxo git por projeto, declarado no `AGENTS.md` (`Fluxo git:`). O padrão continua direto no `main`, para os repositórios privados; com `branches e PRs`, cada tarefa vai num branch e chega ao `main` por pull request, inclusive o fechamento de versão, e a tag só é criada depois do merge.
 - `stawix-pipeline`: referência do card no formato devolvido pelo Skyle (`#24` ou `SK-24`), com a issue do GitHub junto quando houver.
 
